@@ -50,6 +50,12 @@ Spark-X2.6-4B&1.7B is available on the following platforms. Choose the most suit
 | Ollama | [Spark-X2.6 in Ollama](https://ollama.com/SparkLLM) | Download and run the model locally with Ollama |
 
 
+<picture><img src="https://spark-x25-community-report.vercel.app/download-history/all-channels.svg" alt="Spark downloads and pulls across tracked channels, including HF community models"></picture>
+
+<picture><img src="https://spark-x25-community-report.vercel.app/download-history/hf-community.svg" alt="Cumulative Hugging Face downloads for official Spark and community models"></picture>
+
+<picture><img src="https://spark-x25-community-report.vercel.app/download-history/hf-official.svg" alt="Cumulative Hugging Face downloads for official XHToken models"></picture>
+
 ## Benchmarks
 We evaluate our models and compare them with leading on-device models of similar size across a broad range of tasks, including agent, code, math,  general and knowledge.
 
