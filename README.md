@@ -50,11 +50,7 @@ Spark-X2.6-4B&1.7B is available on the following platforms. Choose the most suit
 | Ollama | [Spark-X2.6 in Ollama](https://ollama.com/SparkLLM) | Download and run the model locally with Ollama |
 
 
-<table><tbody><tr>
-<td><picture><img width="260" src="https://spark-x25-community-report.vercel.app/download-history/all-channels.svg?layout=compact" alt="Spark downloads and pulls across tracked channels, including HF community models"></picture></td>
-<td><picture><img width="260" src="https://spark-x25-community-report.vercel.app/download-history/hf-community.svg?layout=compact" alt="Cumulative Hugging Face downloads for official Spark and community models"></picture></td>
-<td><picture><img width="260" src="https://spark-x25-community-report.vercel.app/download-history/hf-official.svg?layout=compact" alt="Cumulative Hugging Face downloads for official XHToken models"></picture></td>
-</tr></tbody></table>
+<table><tbody><tr><td nowrap><picture><img width="260" src="https://spark-x25-community-report.vercel.app/download-history/all-channels.svg?layout=compact" alt="Spark downloads and pulls across tracked channels, including HF community models"></picture>&nbsp;<picture><img width="260" src="https://spark-x25-community-report.vercel.app/download-history/hf-community.svg?layout=compact" alt="Cumulative Hugging Face downloads for official Spark and community models"></picture>&nbsp;<picture><img width="260" src="https://spark-x25-community-report.vercel.app/download-history/hf-official.svg?layout=compact" alt="Cumulative Hugging Face downloads for official XHToken models"></picture></td></tr></tbody></table>
 
 ## Benchmarks
 We evaluate our models and compare them with leading on-device models of similar size across a broad range of tasks, including agent, code, math,  general and knowledge.
