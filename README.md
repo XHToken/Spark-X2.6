@@ -59,14 +59,14 @@ We evaluate our models and compare them with leading on-device models of similar
 Spark-X2.6-4B achieves best-in-class performance among models of comparable size, while matching or exceeding the performance of larger 9B models on several benchmarks.
 
 <p align="center">
-  <img src="./assets/benchmark_list_sparkx26_4b.svg" alt="all Spark-X2.6-4B benchmarks" width="1010">
+  <img src="https://cdn.jsdelivr.net/gh/XHToken/Spark-X2.6@27ef075943cd9af43c1d1138e2ee267f1a4f872c/assets/benchmark_list_sparkx26_4b.svg" alt="all Spark-X2.6-4B benchmarks" width="1010">
 </p>
 
 ### Spark-X2.6-1.7B
 Spark-X2.6-1.7B surpasses models of comparable size on most benchmarks, delivering state-of-the-art results.
 
 <p align="center">
-  <img src="./assets/benchmark_list_sparkx26_1.7b.svg" alt="all Spark-X2.6-1.7B benchmarks" width="1010">
+  <img src="https://cdn.jsdelivr.net/gh/XHToken/Spark-X2.6@27ef075943cd9af43c1d1138e2ee267f1a4f872c/assets/benchmark_list_sparkx26_1.7b.svg" alt="all Spark-X2.6-1.7B benchmarks" width="1010">
 </p>
 
 ## Edge Inference
@@ -74,13 +74,13 @@ Spark-X2.6-1.7B surpasses models of comparable size on most benchmarks, deliveri
 ### Spark-X2.6-4B
 Spark-X2.6-4B delivers inference efficiency on par with or better than comparable on-device models, including Qwen3.5-4B and Gemma-E4B. It combines this efficiency with stronger capabilities, making it a practical choice for responsive, resource-conscious on-device AI.
 <p align="center">
-  <img src="./assets/edge_inference_sparkx26_4b.svg" alt="Spark-X2.6 inference" width="1010">
+  <img src="https://cdn.jsdelivr.net/gh/XHToken/Spark-X2.6@27ef075943cd9af43c1d1138e2ee267f1a4f872c/assets/edge_inference_sparkx26_4b.svg" alt="Spark-X2.6 inference" width="1010">
 </p>
 
 ### Spark-X2.6-1.7B
 Spark-X2.6-1.7B delivers leading decoding throughput at shorter context lengths among the on-device models we evaluated, including Qwen3.5-2B, MiniCPM-2B, and LFM2.5-2.6B. Moreover, our optimized llama.cpp implementation(https://github.com/XHToken/llama.cpp) amplifies this performance advantage across all tested context lengths on the RTX 4090, underscoring its strong efficiency for responsive local AI.
 <p align="center">
-  <img src="./assets/edge_inference_sparkx26_1.7b.svg" alt="Spark-X2.6 inference" width="1010">
+  <img src="https://cdn.jsdelivr.net/gh/XHToken/Spark-X2.6@27ef075943cd9af43c1d1138e2ee267f1a4f872c/assets/edge_inference_sparkx26_1.7b.svg" alt="Spark-X2.6 inference" width="1010">
 </p>
 
 
