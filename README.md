@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/xhtoken.png" width="15%" />
+  <img src="https://cdn.jsdelivr.net/gh/XHToken/Spark-X2.6@27ef075943cd9af43c1d1138e2ee267f1a4f872c/assets/xhtoken.png" width="15%" />
 </p>
 <h1 align="center">Spark-X2.6-4B & 1.7B: Advancing the Frontier of On-Device Agents for Real-World Tasks</h1>
 
@@ -19,7 +19,7 @@
 Welcome to the GitHub repository of Spark-X2.6 open model series. You can find official information about Spark-X2.6, and post your questions [here(Issues)](https://github.com/XHToken/Spark-X2.6/issues).
 
 <p align="center">
-  <img src="assets/benchmark_spark26_4b.svg" />
+  <img src="https://cdn.jsdelivr.net/gh/XHToken/Spark-X2.6@27ef075943cd9af43c1d1138e2ee267f1a4f872c/assets/benchmark_spark26_4b.svg" />
 </p>
 
 ## Frequently Asked Questions
