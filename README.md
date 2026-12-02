@@ -450,6 +450,18 @@ ollama run SparkLLM/Spark-X2.6-4B
 
 3. Load the model and start chatting.
 
+#### Spark-X2.6-4B reasoning controls
+
+Install the [SparkLLM model definition](https://lmstudio.ai/sparkllm/spark-x2.6-4b-reasoning) to use the official 4B GGUF weights with selectable reasoning effort:
+
+```bash
+lms get sparkllm/spark-x2.6-4b-reasoning
+```
+
+In a new LM Studio chat, select **Spark X2.6 4B Reasoning**. Turn **Think** off for a direct answer. With **Think** on, click **High Reasoning** (the default) and select **Low** or **High**. In LM Studio 0.4.29 on Windows, the chat retained **Low** after switching to Library and reopening the same chat.
+
+If you see only **Think**, check which model entry is selected. In that version, opening the base **Spark X2.6 4B** GGUF directly exposed only Off/On. [Direct-import issue](https://github.com/lmstudio-ai/lmstudio-bug-tracker/issues/2693)
+
 #### Run with the lms cli
 
 ```bash
