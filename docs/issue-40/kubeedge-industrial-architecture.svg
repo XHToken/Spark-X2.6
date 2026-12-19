@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+<rect width="1600" height="1100" fill="#0B1220"/>
+<text x="70" y="94" fill="#F4F9FF" font-family="Arial,sans-serif" font-weight="bold" font-size="54">Spark-X2.6 × KubeEdge</text>
+<text x="70" y="142" fill="#B9CCDB" font-family="Arial,sans-serif" font-size="27">Proposed industrial edge deployment reference · not a validated 4GB compatibility claim</text>
+<rect x="180" y="190" width="1240" height="174" rx="25" fill="#16304C" stroke="#618BBB" stroke-width="3"/>
+<text x="800" y="244" text-anchor="middle" font-size="32" font-family="Arial,sans-serif" fill="#D6E8F8" font-weight="bold">Cloud / Factory Control Plane</text>
+<text x="800" y="297" text-anchor="middle" font-size="27" font-family="Arial,sans-serif" fill="#B5D7EE">Kubernetes + KubeEdge CloudCore</text>
+<text x="800" y="337" text-anchor="middle" font-size="23" font-family="Arial,sans-serif" fill="#D2E4F2">Image and model version rollout · configuration · monitoring</text>
+<path d="M800 366 V 448" stroke="#7EBBD9" stroke-width="6" stroke-dasharray="14 12"/><path d="M782 427 L800 452 L818 427" fill="none" stroke="#7EBBD9" stroke-width="6"/>
+<text x="835" y="405" font-size="23" font-family="Arial,sans-serif" fill="#BED6E7">Cloud-edge control; data egress subject to policy</text>
+<rect x="90" y="477" width="1420" height="456" rx="26" fill="#12283B" stroke="#43B6A5" stroke-width="3"/>
+<text x="800" y="528" text-anchor="middle" font-size="34" font-weight="bold" fill="#E5F4FF" font-family="Arial,sans-serif">Industrial Edge / Factory Gateway · KubeEdge EdgeCore</text>
+<rect x="138" y="560" width="626" height="231" rx="19" fill="#1F4054"/>
+<text x="176" y="611" font-size="30" font-weight="bold" fill="#7DE7C9" font-family="Arial,sans-serif">4GB RAM · Candidate pilot</text>
+<text x="176" y="663" font-size="27" fill="#F1F7FB" font-family="Arial,sans-serif">Spark-X2.6-1.7B Q4 · llama.cpp</text>
+<text x="176" y="707" font-size="24" fill="#D4E3EF" font-family="Arial,sans-serif">Short context · single concurrency</text>
+<text x="176" y="754" font-size="22" fill="#FFCC96" font-family="Arial,sans-serif">Measure peak RAM before claiming support</text>
+<rect x="834" y="560" width="626" height="231" rx="19" fill="#1F4054"/>
+<text x="872" y="611" font-size="30" font-weight="bold" fill="#7DE7C9" font-family="Arial,sans-serif">8GB RAM · Candidate pilot</text>
+<text x="872" y="663" font-size="27" fill="#F1F7FB" font-family="Arial,sans-serif">Spark-X2.6-1.7B Q4 · llama.cpp</text>
+<text x="872" y="707" font-size="24" fill="#D4E3EF" font-family="Arial,sans-serif">CPU ARM / x86 throughput baseline</text>
+<text x="872" y="754" font-size="22" fill="#FFCC96" font-family="Arial,sans-serif">DSpark only after memory/speed validation</text>
+<path d="M800 793 V 834" stroke="#7EBBD9" stroke-width="5"/><path d="M785 822 L800 842 L815 822" fill="none" stroke="#7EBBD9" stroke-width="5"/>
+<rect x="156" y="842" width="1288" height="61" rx="13" fill="#274E5D"/>
+<text x="800" y="881" text-anchor="middle" font-size="26" font-family="Arial,sans-serif" fill="#F4FBFE">Local device adapter: authorized telemetry, logs and industrial protocols (e.g. MQTT)</text>
+<path d="M800 936 V 977" stroke="#7EBBD9" stroke-width="5"/><path d="M785 963 L800 981 L815 963" fill="none" stroke="#7EBBD9" stroke-width="5"/>
+<rect x="180" y="984" width="1240" height="78" rx="17" fill="#172D46"/>
+<text x="800" y="1019" text-anchor="middle" font-size="26" fill="#F2F8FF" font-family="Arial,sans-serif">Industrial PLC / sensors / gateway · local data processing</text>
+<text x="800" y="1049" text-anchor="middle" font-size="21" fill="#B7CBDD" font-family="Arial,sans-serif">Secrets, authorization, encryption, auditing and retention require independent controls</text>
+</svg>
