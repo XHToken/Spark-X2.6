@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720">
+<rect width="1400" height="720" fill="#F9FAFD"/>
+<text x="54" y="85" font-size="41" font-weight="700" font-family="Arial, Helvetica, sans-serif" fill="#172033">Hermes Desktop: provider changes after model selection</text>
+<text x="54" y="129" font-size="24" font-family="Arial, Helvetica, sans-serif" fill="#6C7484">Sanitized UI reconstruction based on user screenshots · macOS and Windows reported</text>
+<rect x="54" y="190" width="606" height="369" rx="22" fill="#FFF" stroke="#CBD4E1" stroke-width="3"/>
+<text x="86" y="243" font-size="30" font-weight="700" font-family="Arial, Helvetica, sans-serif" fill="#263446">Main model settings</text>
+<text x="86" y="301" font-size="24" font-family="Arial, Helvetica, sans-serif" fill="#516277">Provider</text>
+<rect x="302" y="264" width="322" height="58" rx="9" fill="#F0EAFE" stroke="#8055DD" stroke-width="3"/>
+<text x="332" y="301" font-size="27" font-family="Arial, Helvetica, sans-serif" fill="#5027C5">Local</text>
+<text x="86" y="386" font-size="24" font-family="Arial, Helvetica, sans-serif" fill="#516277">Model</text>
+<rect x="302" y="351" width="322" height="58" rx="9" fill="#F0EAFE" stroke="#8055DD" stroke-width="3"/>
+<text x="320" y="388" font-size="25" font-family="Arial, Helvetica, sans-serif" fill="#5027C5">Spark-X2.6-4B</text>
+<rect x="466" y="452" width="158" height="58" rx="9" fill="#6F35D9"/>
+<text x="511" y="488" font-size="25" font-family="Arial, Helvetica, sans-serif" fill="#FFF">Apply</text>
+<path d="M682 363 H730" stroke="#788BA0" stroke-width="8"/><path d="M714 347 L739 363 L714 379" fill="none" stroke="#788BA0" stroke-width="8"/>
+<rect x="746" y="190" width="600" height="369" rx="22" fill="#FFF" stroke="#F2B4B9" stroke-width="3"/>
+<text x="778" y="243" font-size="30" font-weight="700" font-family="Arial, Helvetica, sans-serif" fill="#263446">Chat picker / subsequent request</text>
+<text x="778" y="301" font-size="24" font-family="Arial, Helvetica, sans-serif" fill="#516277">Provider</text>
+<rect x="996" y="264" width="318" height="58" rx="9" fill="#FFF2F2" stroke="#D74B62" stroke-width="3"/>
+<text x="1028" y="301" font-size="27" font-family="Arial, Helvetica, sans-serif" fill="#B41C34">Bailian (custom)</text>
+<text x="778" y="386" font-size="24" font-family="Arial, Helvetica, sans-serif" fill="#516277">Model</text>
+<rect x="996" y="351" width="318" height="58" rx="9" fill="#FFF2F2" stroke="#D74B62" stroke-width="3"/>
+<text x="1014" y="388" font-size="25" font-family="Arial, Helvetica, sans-serif" fill="#B41C34">Spark-X2.6-4B</text>
+<rect x="784" y="452" width="530" height="58" rx="9" fill="#252934"/>
+<text x="820" y="490" font-size="26" font-family="Arial, Helvetica, sans-serif" fill="#FFB6BF">HTTP 404: Model not exist.</text>
+<text x="54" y="630" font-size="26" font-family="Arial, Helvetica, sans-serif" fill="#28364D">Observed: after applying Local, the model picker or chat uses the separately configured Bailian endpoint.</text>
+<text x="54" y="677" font-size="19" font-family="Arial, Helvetica, sans-serif" fill="#8A94A3">User report; exact Desktop build not captured. Visual transcription, not a literal screenshot. No keys or private hosts shown.</text>
+</svg>
